@@ -15,5 +15,5 @@ var SHOP={
   codFee:50,            // cash on delivery fee outside Kharagpur (Rs)
   bulkKg:100,           // orders above this many kg go to WhatsApp
   whatsapp:'919832502297',
-  upi:''                // your UPI ID, for example 'name@bank'. Leave empty to say "we will call you with details"
+  upi:'swayamswain6@okaxis'                // your UPI ID, for example 'name@bank'. Leave empty to say "we will call you with details"
 };
