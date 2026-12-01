@@ -3,7 +3,7 @@
 // 1. Your Supabase project. The key is the PUBLISHABLE key (safe to be public). Never paste a secret key here.
 var SB={
   url:'https://vxvwkeapbwgenrilwdus.supabase.co',
-  key:'PASTE-YOUR-PUBLISHABLE-KEY-HERE'
+  key:'sb_publishable_uDnOjlqmHl0PYrYbpXkyHA_GvdoaeZD'
 };
 
 // 2. Shop settings
